@@ -1,0 +1,12 @@
+{
+  "name": "ci-failure-lab",
+  "version": "1.0.0",
+  "description": "Practice repository for investigating CI failures. Not a product.",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
