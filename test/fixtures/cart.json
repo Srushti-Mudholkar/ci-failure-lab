@@ -1,0 +1,7 @@
+{
+  "taxRate": 0.1,
+  "items": [
+    { "price": 100, "quantity": 2 },
+    { "price": 50, "qty": 1 }
+  ]
+}

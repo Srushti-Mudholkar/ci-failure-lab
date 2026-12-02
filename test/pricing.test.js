@@ -27,3 +27,8 @@ test('calculateTotal: sums items and adds tax', () => {
 test('calculateTotal: empty cart totals 0', () => {
   assert.equal(calculateTotal([], 0.18), 0);
 });
+
+test('calculateTotal: totals the sample cart fixture', () => {
+  const cart = require('./fixtures/cart.json');
+  assert.equal(calculateTotal(cart.items, cart.taxRate), 275);
+});
